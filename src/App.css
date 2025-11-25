@@ -1,38 +1,112 @@
-.App {
-  text-align: center;
+/* --- Container --- */
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* --- Buttons --- */
+.button {
+  padding: 5px 10px;
+  background-color: #ddd;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin: 2px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.button:hover {
+  background-color: #bbb;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* --- Top bar --- */
+.top-bar {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  margin-bottom: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.user-box {
+  border: 1px solid #ddd;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: #fff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* --- Controls --- */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+/* --- List grid --- */
+.list-grid {
+  display: grid;
+  gap: 15px;
+}
+
+/* --- List header --- */
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list-name {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.list-name-input {
+  font-size: 1.5em;
+  padding: 5px;
+  width: 100%;
+}
+
+/* --- Items list --- */
+.items-list {
+  list-style: none;
+  padding: 0;
+}
+
+.item {
+  padding: 5px;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 4px;
+  background-color: #fff;
+  border: 1px solid #eee;
+}
+
+.item.completed {
+  background-color: #eaeaea;
+  text-decoration: line-through;
+}
+
+/* --- Checkbox label --- */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+/* --- Back button --- */
+.back-btn {
+  margin-bottom: 10px;
+}
+
+/* --- Card style --- */
+.ramecekStyl {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
 }
